@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday My Ethen ❤️</title>
+    <link rel="stylesheet" href="stylebd.css">
+</head>
+
+<body>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="ilikebetter.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="container">
+        <h1>Happy 18th Birthday Ethen 💕</h1>
+        <h2>You’re officially 18 now 💫</h2>
+
+        <p>
+            Even though miles separate us,  
+            my heart is always with you.  
+            Watching you grow into the man you’re becoming  
+            makes me so proud every single day.
+        </p>
+
+        <button id="surpriseBtn">Click for a Surprise 💌</button>
+
+        <p id="hiddenMessage" style="display:none;">
+            Distance means nothing when someone means everything.  
+            No matter where life takes us,  
+            I’ll always support you and believe in you.  
+            Happy Birthday ❤️
+
+            </p>
+
+        <div class="quote">
+            “One day the distance will just be a memory.”
+        </div>
+
+        <!-- NEW PLAY BUTTON -->
+        <button id="playMusicBtn">▶ Play Music</button>
+    </div>
+
+    <div class="hearts">
+        <span>❤️</span>
+        <span>❤️</span>
+        <span>❤️</span>
+        <span>❤️</span>
+        <span>❤️</span>
+    </div>
+
+    <script>
+        window.onload = function() {
+            const btn = document.getElementById("surpriseBtn");
+            const msg = document.getElementById("hiddenMessage");
+            const music = document.getElementById("bgMusic");
+            const playBtn = document.getElementById("playMusicBtn");
+
+            // Show hidden message
+            btn.addEventListener("click", function() {
+                msg.style.display = "block";
+            });
+
+            // Play / Pause music
+            playBtn.addEventListener("click", function() {
+                if (music.paused) {
+                    music.play();
+                    playBtn.textContent = "⏸ Pause Music";
+                } else {
+                    music.pause();
+                    playBtn.textContent = "▶ Play Music";
+                }
+            });
+        };
+    </script>
+
+</body>
+</html>
+

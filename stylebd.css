@@ -1,0 +1,100 @@
+/* Background */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Main Card */
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    width: 75%;
+    max-width: 600px;
+    margin: 100px auto;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Headings */
+h1 {
+    color: #ff2e63;
+    font-size: 36px;
+}
+
+h2 {
+    color: #444;
+}
+
+/* Text */
+p {
+    font-size: 17px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Button */
+button {
+    background-color: #ff2e63;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #e6004c;
+}
+
+/* Hidden Message */
+#hiddenMessage {
+    display: none;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #ff2e63;
+}
+
+/* Quote */
+.quote {
+    margin-top: 25px;
+    font-style: italic;
+    color: #777;
+}
+
+/* Floating Hearts */
+.hearts {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+.hearts span {
+    position: absolute;
+    bottom: -50px;
+    font-size: 25px;
+    animation: float 8s linear infinite;
+    opacity: 0.8;
+}
+
+.hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.hearts span:nth-child(2) { left: 30%; animation-delay: 2s; }
+.hearts span:nth-child(3) { left: 50%; animation-delay: 4s; }
+.hearts span:nth-child(4) { left: 70%; animation-delay: 1s; }
+.hearts span:nth-child(5) { left: 90%; animation-delay: 3s; }
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-900px);
+        opacity: 0;
+    }
+}
